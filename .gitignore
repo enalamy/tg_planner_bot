@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+
+# Secret environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code / Code Runner temporary file
+tempCodeRunnerFile.py
+
+# Downloaded voice messages
+voices/
+
+# Logs
+*.log
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Windows system files
+Thumbs.db
+desktop.ini
